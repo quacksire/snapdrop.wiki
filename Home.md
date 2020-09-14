@@ -11,7 +11,7 @@
 * [NodeJS](https://nodejs.org/en/)
 * [Material Design](https://material.google.com/)
 
-> If you want to self-host your own instance, [you can with docker.](/wiki/local-dev.md)
+> If you want to self-host your own instance, you can with docker. Instructions in Local Development
 
 ## Support the Snapdrop Community
 Snapdrop is free. Still, we have to pay for the server. If you want to contribute, please use PayPal:
@@ -27,12 +27,12 @@ Alternatively, you can become a [Github Sponsor](https://github.com/sponsors/Rob
 Thanks a lot for supporting free and open software!
 
 
-> Have any questions? You can read our [FAQ](/wiki/faq)
+> Have any questions? You can read our FAQ
 
 
 
 ## Apps
-1. [Snapdrop PWA](/docs/faq.md) <!-- Don't know how to do a direct link -->
+1. Snapdrop PWA (For install, check FAQ)
 
  1. [Snapdrop Desktop App](https://github.com/infin1tyy/snapdrop-desktop) built on top of Electron. (Thanks to [Infin1tyy!](https://github.com/infin1tyy/)).
 
