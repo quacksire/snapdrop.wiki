@@ -32,6 +32,3 @@ We are not trying to optimize for some edge-cases. We are optimizing the user fl
 * Fix bugs and make a pull request. 
 * Do security analysis and suggestions
 
-
-[< Back](home)
-< Back
