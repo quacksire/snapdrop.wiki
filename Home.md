@@ -36,5 +36,7 @@ Thanks a lot for supporting free and open software!
 
  1. [Snapdrop Desktop App](https://github.com/infin1tyy/snapdrop-desktop) built on top of Electron. (Thanks to [Infin1tyy!](https://github.com/infin1tyy/)).
 
- 1. Feel free to make one :)
+ 1. [Snapdrop Flutter App](https://github.com/congnguyendinh0/snapdrop_flutter) built with Flutter (Thanks to [congnguyendinh0!](https://github.com/congnguyendinh0)) 
+
+1. Feel free to make one :)
 
